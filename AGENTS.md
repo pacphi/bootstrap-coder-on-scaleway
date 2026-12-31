@@ -2,6 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Ask first
+
+**Ask before anything that changes real cloud resources.** Never run `setup.sh`, `teardown.sh`, `terraform apply`, `terraform destroy` or a deploy or teardown workflow without a clear yes for that environment. They cost money or delete data. `setup.sh --dry-run` and `terraform plan` are fine; `teardown.sh` has no dry run.
+
 ## Project Overview
 
 This is a **Terraform-based Infrastructure as Code (IaC)** project that deploys enterprise-grade **Coder development environments** on **Scaleway's managed Kubernetes** (Kapsule). The system provides 21+ workspace templates, multi-environment deployment, comprehensive cost management, and AI-enhanced development capabilities.
